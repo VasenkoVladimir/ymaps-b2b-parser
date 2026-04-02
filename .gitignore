@@ -17,3 +17,4 @@ yandex-maps-scraper/services/data/artifacts/
 node_modules/
 dist/
 build/
+AGENTS.md
